@@ -79,7 +79,7 @@ pip install -r requirements.txt
 
 ### 2. Run the demo
 Open `src/demo_checking.ipynb` in Jupyter and run all cells.
-Make sure `checkpoints/best_model_v2_fix.pt` and `vocab/vocabulary.pkl` 
+Make sure `checkpoints/best_model_v2` and `vocab/vocabulary.pkl` 
 are in place before running.
 
 ### 3. Explore step by step
@@ -123,7 +123,7 @@ saved at epoch 22.
 - **Sentiment polarity** — The model identifies product domain (book, cd, 
 dvd) reliably but does not reliably distinguish positive from negative 
 reviews. This requires more training data.
-- **Vocabulary gaps** — Product names not seen during training appear as 
+- **Vocabulary gaps** — Product names not seen during training appear as "..."
  in outputs.
 - **ROUGE scores** — ROUGE-1 of 0.064 is low compared to state-of-the-art 
 (0.35–0.45), but those systems use millions of samples and Transformer 
